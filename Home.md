@@ -1,1 +1,1 @@
-print('hello world!')
+print('first project of cpp!')
